@@ -2,7 +2,7 @@
 # Refresh expectations/manifest.json from the emf-rs engine (the oracle).
 #
 # emf-rs emits its measured receipts over this corpus
-# (`cargo run -p emf --example receipts` in a claricle/emf-rs checkout);
+# (`cargo run -p emf --example receipts` in a eikogram/eikogram-emf-rs checkout);
 # this script turns that emission into the manifest, hashing every
 # fixture for integrity.
 set -e

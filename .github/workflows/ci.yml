@@ -23,7 +23,7 @@ jobs:
           path: emf-testsuite
       - uses: actions/checkout@v6
         with:
-          repository: claricle/emf-rs
+          repository: eikogram/eikogram-emf-rs
           path: emf-rs
       - uses: dtolnay/rust-toolchain@stable
       - run: python3 script/validate.py
