@@ -2,7 +2,7 @@
 # Refresh expectations/manifest.json from the emf-rs engine (the oracle).
 #
 # emf-rs emits its measured receipts over this corpus
-# (`cargo run -p emf --example receipts` in a eikogram/eikogram-emf-rs checkout);
+# (`cargo run -p eikogram-emf-core --example receipts` in a eikogram/eikogram-emf checkout);
 # this script turns that emission into the manifest, hashing every
 # fixture for integrity.
 set -e
@@ -14,7 +14,7 @@ import json, hashlib, pathlib, subprocess, sys
 
 emf_rs = pathlib.Path(sys.argv[1])
 receipts = json.loads(subprocess.run(
-    ["cargo", "run", "--quiet", "-p", "emf", "--example", "receipts", "--manifest-path", str(emf_rs / "Cargo.toml")],
+    ["cargo", "run", "--quiet", "-p", "eikogram-emf-core", "--example", "receipts", "--manifest-path", str(emf_rs / "Cargo.toml")],
     capture_output=True, text=True, check=True).stdout.strip().splitlines()[-1])
 
 corpus = pathlib.Path("corpus")

@@ -3,7 +3,7 @@
 The cross-platform, cross-language test suite for the Windows metafile
 family — EMF, WMF, and EMF+ — consumed by
 https://github.com/eikogram/eikogram-emf-ruby[the emf gem] (Ruby),
-https://github.com/eikogram/eikogram-emf-rs[emf-rs] (Rust), and any other
+https://github.com/eikogram/eikogram-emf[emf-rs] (Rust), and any other
 consumer, in any language, on any platform.
 
 One corpus, one expectations manifest, many implementations. emf-rs is
